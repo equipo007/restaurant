@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menú | Restaurante</title>
+
+    <link rel="stylesheet" href="style_menu.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         BARRA DE NAVEGACIÓN
+    ========================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <h2>Restaurante</h2>
+                <span>COCINA DE AUTOR</span>
+            </div>
+
+            <ul class="menu-nav">
+
+                <li>
+                    <a href="index.html">
+                        INICIO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="menu.html" class="activo">
+                        MENÚ
+                    </a>
+                </li>
+
+                <li>
+                    <a href="reservaciones.html">
+                        RESERVACIONES
+                    </a>
+                </li>
+
+                <li>
+                    <a href="nosotros.html">
+                        NOSOTROS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html">
+                        CONTACTO
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+
+    <main>
+
+
+        <!-- ENCABEZADO -->
+
+        <section class="encabezado-menu">
+
+            <p class="subtitulo">
+                NUESTRA SELECCIÓN
+            </p>
+
+            <h1>
+                NUESTRO MENÚ
+            </h1>
+
+            <div class="linea-dorada"></div>
+
+            <p class="descripcion">
+                Una selección creada con ingredientes de calidad,
+                técnica y pasión por la cocina.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             FILTROS
+        ========================== -->
+
+        <section class="categorias">
+
+            <button
+                class="categoria activa"
+                data-filtro="todos">
+                TODOS
+            </button>
+
+            <button
+                class="categoria"
+                data-filtro="entradas">
+                ENTRADAS
+            </button>
+
+            <button
+                class="categoria"
+                data-filtro="cortes">
+                CORTES
+            </button>
+
+            <button
+                class="categoria"
+                data-filtro="pastas">
+                PASTAS
+            </button>
+
+            <button
+                class="categoria"
+                data-filtro="mariscos">
+                MARISCOS
+            </button>
+
+            <button
+                class="categoria"
+                data-filtro="postres">
+                POSTRES
+            </button>
+
+        </section>
+
+
+        <!-- =========================
+             PLATILLOS
+        ========================== -->
+
+        <section class="platillos">
+
+
+            <!-- RIB EYE -->
+
+            <article
+                class="plato"
+                data-categoria="cortes">
+
+                <div class="imagen-plato">
+                    <!-- AQUÍ VA LA IMAGEN -->
+                </div>
+
+                <div class="info-plato">
+
+                    <p class="tipo">
+                        CORTES
+                    </p>
+
+                    <h2>
+                        Rib Eye Premium
+                    </h2>
+
+                    <p class="descripcion-plato">
+                        Corte seleccionado acompañado de vegetales
+                        y salsa especial de la casa.
+                    </p>
+
+                    <div class="parte-inferior">
+
+                        <span class="precio">
+                            $420
+                        </span>
+
+                        <button
+                            class="boton-ordenar"
+                            data-producto="Rib Eye Premium"
+                            data-precio="$420">
+                            ORDENAR
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SALMÓN -->
+
+            <article
+                class="plato"
+                data-categoria="mariscos">
+
+                <div class="imagen-plato">
+                    <!-- AQUÍ VA LA IMAGEN -->
+                </div>
+
+                <div class="info-plato">
+
+                    <p class="tipo">
+                        MARISCOS
+                    </p>
+
+                    <h2>
+                        Salmón Especial
+                    </h2>
+
+                    <p class="descripcion-plato">
+                        Salmón sellado con hierbas,
+                        vegetales frescos y reducción especial.
+                    </p>
+
+                    <div class="parte-inferior">
+
+                        <span class="precio">
+                            $350
+                        </span>
+
+                        <button
+                            class="boton-ordenar"
+                            data-producto="Salmón Especial"
+                            data-precio="$350">
+                            ORDENAR
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PASTA -->
+
+            <article
+                class="plato"
+                data-categoria="pastas">
+
+                <div class="imagen-plato">
+                    <!-- AQUÍ VA LA IMAGEN -->
+                </div>
+
+                <div class="info-plato">
+
+                    <p class="tipo">
+                        PASTAS
+                    </p>
+
+                    <h2>
+                        Pasta de la Casa
+                    </h2>
+
+                    <p class="descripcion-plato">
+                        Pasta artesanal preparada con salsa cremosa
+                        e ingredientes seleccionados.
+                    </p>
+
+                    <div class="parte-inferior">
+
+                        <span class="precio">
+                            $280
+                        </span>
+
+                        <button
+                            class="boton-ordenar"
+                            data-producto="Pasta de la Casa"
+                            data-precio="$280">
+                            ORDENAR
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ENTRADA -->
+
+            <article
+                class="plato"
+                data-categoria="entradas">
+
+                <div class="imagen-plato">
+                    <!-- AQUÍ VA LA IMAGEN -->
+                </div>
+
+                <div class="info-plato">
+
+                    <p class="tipo">
+                        ENTRADAS
+                    </p>
+
+                    <h2>
+                        Croquetas de Jamón
+                    </h2>
+
+                    <p class="descripcion-plato">
+                        Croquetas cremosas de jamón
+                        con toque especial de la casa.
+                    </p>
+
+                    <div class="parte-inferior">
+
+                        <span class="precio">
+                            $180
+                        </span>
+
+                        <button
+                            class="boton-ordenar"
+                            data-producto="Croquetas de Jamón"
+                            data-precio="$180">
+                            ORDENAR
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- POSTRE -->
+
+            <article
+                class="plato"
+                data-categoria="postres">
+
+                <div class="imagen-plato">
+                    <!-- AQUÍ VA LA IMAGEN -->
+                </div>
+
+                <div class="info-plato">
+
+                    <p class="tipo">
+                        POSTRES
+                    </p>
+
+                    <h2>
+                        Cheesecake Especial
+                    </h2>
+
+                    <p class="descripcion-plato">
+                        Cheesecake cremoso acompañado
+                        de frutos rojos.
+                    </p>
+
+                    <div class="parte-inferior">
+
+                        <span class="precio">
+                            $160
+                        </span>
+
+                        <button
+                            class="boton-ordenar"
+                            data-producto="Cheesecake Especial"
+                            data-precio="$160">
+                            ORDENAR
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="menu.js"></script>
+
+</body>
+
+</html>

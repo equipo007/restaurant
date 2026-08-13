@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Restaurante</title>
+    <link rel="stylesheet" href="style_contacto.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <h2>Restaurante</h2>
+            <span>COCINA DE AUTOR</span>
+        </div>
+
+        <ul class="menu-nav">
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="menu.html">MENÚ</a></li>
+            <li><a href="reservaciones.html">RESERVACIONES</a></li>
+            <li><a href="nosotros.html">NOSOTROS</a></li>
+            <li><a href="contacto.html" class="activo">CONTACTO</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="contacto-hero">
+        <div class="contacto-info animar">
+            <p class="etiqueta">ESTAMOS PARA ATENDERTE</p>
+            <h1>HABLEMOS <span>CONTIGO</span></h1>
+            <div class="linea-dorada"></div>
+            <p class="descripcion">
+                ¿Tienes alguna pregunta, petición especial o quieres conocer más
+                sobre nuestra experiencia? Escríbenos y con gusto te atenderemos.
+            </p>
+
+            <div class="datos-contacto">
+                <article class="dato">
+                    <div class="icono">◉</div>
+                    <div>
+                        <strong>WHATSAPP</strong>
+                        <p>55 1234 5678</p>
+                    </div>
+                </article>
+
+                <article class="dato">
+                    <div class="icono">✉</div>
+                    <div>
+                        <strong>CORREO</strong>
+                        <p>contacto@restaurante.com</p>
+                    </div>
+                </article>
+
+                <article class="dato">
+                    <div class="icono">◆</div>
+                    <div>
+                        <strong>UBICACIÓN</strong>
+                        <p>Ciudad de México</p>
+                    </div>
+                </article>
+
+                <article class="dato">
+                    <div class="icono">◷</div>
+                    <div>
+                        <strong>HORARIO</strong>
+                        <p>Lunes a Domingo<br>1:00 p.m. - 10:00 p.m.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="contacto-formulario animar">
+            <form id="formulario-contacto">
+                <p class="subtitulo">ENVÍANOS UN MENSAJE</p>
+                <h2>CONTACTO</h2>
+
+                <div class="grupo">
+                    <label for="nombre-contacto">NOMBRE</label>
+                    <input type="text" id="nombre-contacto" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="grupo">
+                    <label for="correo-contacto">CORREO</label>
+                    <input type="email" id="correo-contacto" placeholder="correo@ejemplo.com" required>
+                </div>
+
+                <div class="grupo">
+                    <label for="telefono-contacto">TELÉFONO</label>
+                    <input type="tel" id="telefono-contacto" placeholder="55 1234 5678">
+                </div>
+
+                <div class="grupo">
+                    <label for="asunto-contacto">ASUNTO</label>
+                    <select id="asunto-contacto" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="Reservación">Reservación</option>
+                        <option value="Evento privado">Evento privado</option>
+                        <option value="Información">Información</option>
+                        <option value="Comentario">Comentario</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label for="mensaje-contacto">MENSAJE</label>
+                    <textarea id="mensaje-contacto" rows="5" placeholder="Cuéntanos cómo podemos ayudarte..." required></textarea>
+                </div>
+
+                <button type="submit" class="boton-enviar">
+                    <span>ENVIAR POR WHATSAPP</span>
+                    <span>→</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <section class="ubicacion animar">
+        <div class="titulo-seccion">
+            <p>VISÍTANOS</p>
+            <h2>TE ESPERAMOS</h2>
+        </div>
+
+        <div class="mapa-placeholder">
+            <div>
+                <span>◆</span>
+                <h3>RESTAURANTE</h3>
+                <p>Ciudad de México</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="contacto.js"></script>
+</body>
+</html>

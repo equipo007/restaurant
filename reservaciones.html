@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservaciones | Restaurante</title>
+
+    <link rel="stylesheet" href="style_reservaciones.css">
+</head>
+
+<body>
+
+    <!-- ========================================
+         NAVEGACIÓN
+    ========================================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <h2>Restaurante</h2>
+                <span>COCINA DE AUTOR</span>
+            </div>
+
+            <ul class="menu-nav">
+
+                <li>
+                    <a href="index.html">
+                        INICIO
+                    </a>
+                </li>
+
+                <li>
+                    <a href="menu.html">
+                        MENÚ
+                    </a>
+                </li>
+
+                <li>
+                    <a href="reservaciones.html" class="activo">
+                        RESERVACIONES
+                    </a>
+                </li>
+
+                <li>
+                    <a href="nosotros.html">
+                        NOSOTROS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contacto.html">
+                        CONTACTO
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ========================================
+         CONTENIDO PRINCIPAL
+    ========================================= -->
+
+    <main>
+
+        <section class="reservaciones">
+
+
+            <!-- ========================================
+                 INFORMACIÓN DEL RESTAURANTE
+            ========================================= -->
+
+            <div class="lado-info">
+
+                <p class="etiqueta">
+                    RESERVA TU MESA
+                </p>
+
+                <h1>
+                    UNA EXPERIENCIA
+                    <span>INOLVIDABLE</span>
+                </h1>
+
+                <div class="linea-dorada"></div>
+
+                <p class="descripcion">
+                    Reserva tu mesa y disfruta de una experiencia
+                    gastronómica creada para compartir grandes momentos.
+                </p>
+
+
+                <div class="datos-restaurante">
+
+
+                    <!-- HORARIO -->
+
+                    <div class="dato">
+
+                        <div class="icono">
+                            ◷
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                HORARIO
+                            </strong>
+
+                            <p>
+                                Lunes a Domingo
+                                <br>
+                                1:00 p.m. - 10:00 p.m.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- WHATSAPP -->
+
+                    <div class="dato">
+
+                        <div class="icono">
+                            ◉
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                WHATSAPP
+                            </strong>
+
+                            <p>
+                                55 1234 5678
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- UBICACIÓN -->
+
+                    <div class="dato">
+
+                        <div class="icono">
+                            ◆
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                UBICACIÓN
+                            </strong>
+
+                            <p>
+                                Ciudad de México
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================================
+                 FORMULARIO
+            ========================================= -->
+
+            <div class="lado-formulario">
+
+                <form id="formulario-reserva">
+
+                    <h2>
+                        RESERVAR MESA
+                    </h2>
+
+                    <p class="texto-formulario">
+                        Completa tus datos para solicitar una reservación.
+                    </p>
+
+
+                    <!-- NOMBRE -->
+
+                    <div class="grupo-formulario">
+
+                        <label for="nombre">
+                            NOMBRE
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Tu nombre"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- TELÉFONO -->
+
+                    <div class="grupo-formulario">
+
+                        <label for="telefono">
+                            TELÉFONO
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="telefono"
+                            name="telefono"
+                            placeholder="55 1234 5678"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- FECHA Y HORA -->
+
+                    <div class="fila-formulario">
+
+                        <div class="grupo-formulario">
+
+                            <label for="fecha">
+                                FECHA
+                            </label>
+
+                            <input
+                                type="date"
+                                id="fecha"
+                                name="fecha"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="grupo-formulario">
+
+                            <label for="hora">
+                                HORA
+                            </label>
+
+                            <input
+                                type="time"
+                                id="hora"
+                                name="hora"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PERSONAS -->
+
+                    <div class="grupo-formulario">
+
+                        <label for="personas">
+                            NÚMERO DE PERSONAS
+                        </label>
+
+                        <select
+                            id="personas"
+                            name="personas"
+                            required
+                        >
+
+                            <option value="">
+                                Selecciona una opción
+                            </option>
+
+                            <option value="1">
+                                1 persona
+                            </option>
+
+                            <option value="2">
+                                2 personas
+                            </option>
+
+                            <option value="3">
+                                3 personas
+                            </option>
+
+                            <option value="4">
+                                4 personas
+                            </option>
+
+                            <option value="5">
+                                5 personas
+                            </option>
+
+                            <option value="6">
+                                6 personas
+                            </option>
+
+                            <option value="7">
+                                7 personas
+                            </option>
+
+                            <option value="8">
+                                8 personas
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- COMENTARIOS -->
+
+                    <div class="grupo-formulario">
+
+                        <label for="comentarios">
+                            COMENTARIOS
+                        </label>
+
+                        <textarea
+                            id="comentarios"
+                            name="comentarios"
+                            rows="4"
+                            placeholder="Alguna petición especial..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- BOTÓN -->
+
+                    <button
+                        type="submit"
+                        class="boton-reservar"
+                        id="boton-reservar"
+                    >
+
+                        <span id="texto-boton">
+                            SOLICITAR RESERVACIÓN
+                        </span>
+
+                        <span id="icono-boton">
+                            →
+                        </span>
+
+                    </button>
+
+                </form>
+
+
+                <!-- ========================================
+                     RESULTADO DE RESERVACIÓN
+                ========================================= -->
+
+                <div
+                    id="resultado-reserva"
+                    class="resultado-reserva"
+                >
+
+                    <div
+                        id="cargando"
+                        class="cargando"
+                    ></div>
+
+
+                    <h3 id="estado-reserva">
+                        Procesando reservación...
+                    </h3>
+
+
+                    <!-- QR -->
+
+                    <div id="qr-reserva"></div>
+
+
+                    <!-- CÓDIGO -->
+
+                    <p id="codigo-reserva"></p>
+
+
+                    <!-- ABRIR PDF -->
+
+                    <button
+                        type="button"
+                        id="boton-pdf"
+                        class="boton-pdf"
+                        hidden
+                    >
+                        ABRIR RESERVACIÓN PDF
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         LIBRERÍAS
+    ========================================= -->
+
+    <!-- GENERADOR DE QR -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- GENERADOR DE PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+
+    <!-- ========================================
+         TU JAVASCRIPT GENERAL
+    ========================================= -->
+
+    <script src="reservaciones.js"></script>
+
+</body>
+
+</html>

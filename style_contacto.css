@@ -1,0 +1,28 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{min-height:100vh;background:radial-gradient(circle at 20% 10%,#1a1a1a,#050505 45%);color:#fff;font-family:Arial,sans-serif}
+header{width:100%;position:sticky;top:0;z-index:1000;background:rgba(5,5,5,.96);border-bottom:1px solid rgba(201,169,110,.2);backdrop-filter:blur(12px)}
+.navbar{max-width:1400px;min-height:110px;margin:auto;padding:20px 60px;display:flex;justify-content:space-between;align-items:center}
+.logo{text-align:center;color:#c9a96e}.logo h2{font-family:Georgia,serif;font-size:30px;font-weight:400;letter-spacing:2px}.logo span{display:block;margin-top:6px;color:#a98b55;font-size:9px;letter-spacing:4px}
+.menu-nav{list-style:none;display:flex;gap:42px;align-items:center}.menu-nav a{position:relative;color:#ccc;text-decoration:none;font-size:13px;letter-spacing:2px;transition:.3s}.menu-nav a::after{content:"";position:absolute;left:0;bottom:-12px;width:0;height:2px;background:#c9a96e;transition:.3s}.menu-nav a:hover,.menu-nav a.activo{color:#c9a96e}.menu-nav a:hover::after,.menu-nav a.activo::after{width:100%}
+
+.contacto-hero{max-width:1300px;min-height:calc(100vh - 110px);margin:auto;padding:80px 40px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.contacto-info{padding:30px}.etiqueta,.subtitulo{color:#c9a96e;font-size:11px;letter-spacing:4px;margin-bottom:18px}
+.contacto-info h1{font-family:Georgia,serif;font-size:clamp(48px,5vw,72px);font-weight:400;line-height:1.05;letter-spacing:2px}.contacto-info h1 span{display:block;color:#c9a96e}
+.linea-dorada{width:150px;height:1px;margin:30px 0;background:linear-gradient(90deg,#c9a96e,transparent)}
+.descripcion{max-width:540px;color:#999;font-size:15px;line-height:1.9;margin-bottom:42px}
+.datos-contacto{display:grid;grid-template-columns:1fr 1fr;gap:24px}.dato{display:flex;gap:15px;align-items:center}.icono{width:48px;height:48px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border:1px solid #c9a96e;border-radius:50%;color:#c9a96e}.dato strong{display:block;color:#c9a96e;font-size:10px;letter-spacing:2px;margin-bottom:5px}.dato p{color:#aaa;font-size:13px;line-height:1.5}
+
+#formulario-contacto{padding:45px;background:linear-gradient(145deg,#111,#080808);border:1px solid rgba(201,169,110,.3);border-radius:8px;box-shadow:0 25px 70px rgba(0,0,0,.65)}
+#formulario-contacto h2{font-family:Georgia,serif;font-size:34px;font-weight:400;letter-spacing:2px;margin-bottom:30px}
+.grupo{margin-bottom:20px}.grupo label{display:block;color:#c9a96e;font-size:10px;letter-spacing:2px;margin-bottom:9px}
+.grupo input,.grupo select,.grupo textarea{width:100%;padding:14px 15px;border:1px solid #333;border-radius:3px;outline:none;background:#090909;color:#fff;font-family:Arial,sans-serif;font-size:14px;transition:.3s}
+.grupo textarea{resize:vertical}.grupo input:focus,.grupo select:focus,.grupo textarea:focus{border-color:#c9a96e;box-shadow:0 0 0 3px rgba(201,169,110,.08)}
+.boton-enviar{width:100%;margin-top:8px;padding:17px 20px;display:flex;justify-content:space-between;align-items:center;border:1px solid #c9a96e;border-radius:3px;background:linear-gradient(135deg,#604018,#c9a96e);color:#fff;font-size:12px;font-weight:bold;letter-spacing:2px;cursor:pointer;transition:.3s}.boton-enviar:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(201,169,110,.25)}
+
+.ubicacion{max-width:1230px;margin:40px auto 120px;padding:0 40px}.titulo-seccion{text-align:center;margin-bottom:45px}.titulo-seccion p{color:#c9a96e;font-size:11px;letter-spacing:4px;margin-bottom:14px}.titulo-seccion h2{font-family:Georgia,serif;font-size:46px;font-weight:400}
+.mapa-placeholder{min-height:360px;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle,#272727,#0b0b0b 65%);border:1px solid rgba(201,169,110,.25);border-radius:8px}.mapa-placeholder span{display:block;color:#c9a96e;font-size:30px;margin-bottom:15px}.mapa-placeholder h3{font-family:Georgia,serif;color:#c9a96e;font-size:24px;font-weight:400;letter-spacing:3px;margin-bottom:10px}.mapa-placeholder p{color:#888;letter-spacing:2px}
+.animar{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.animar.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:950px){.navbar{padding:25px 20px;flex-direction:column;gap:25px}.menu-nav{justify-content:center;flex-wrap:wrap;gap:20px}.contacto-hero{grid-template-columns:1fr;gap:40px;padding:60px 25px}.datos-contacto{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.contacto-info{padding:10px}.contacto-info h1{font-size:42px}.datos-contacto{grid-template-columns:1fr}#formulario-contacto{padding:30px 20px}.menu-nav a{font-size:10px;letter-spacing:1px}.ubicacion{padding:0 20px}.titulo-seccion h2{font-size:38px}}

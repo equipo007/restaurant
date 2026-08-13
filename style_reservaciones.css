@@ -1,0 +1,839 @@
+/* ========================================
+   GENERAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            #1a1a1a,
+            #050505 45%
+        );
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ========================================
+   NAVEGACIÓN
+======================================== */
+
+header {
+    width: 100%;
+    background: rgba(5, 5, 5, 0.96);
+    border-bottom: 1px solid rgba(201, 169, 110, 0.20);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    max-width: 1400px;
+    min-height: 110px;
+
+    margin: auto;
+    padding: 20px 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* ========================================
+   LOGO
+======================================== */
+
+.logo {
+    text-align: center;
+    color: #c9a96e;
+}
+
+.logo h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    display: block;
+    margin-top: 6px;
+
+    color: #a98b55;
+
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+
+/* ========================================
+   MENÚ
+======================================== */
+
+.menu-nav {
+    list-style: none;
+
+    display: flex;
+    gap: 42px;
+    align-items: center;
+}
+
+.menu-nav a {
+    position: relative;
+
+    color: #cccccc;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    letter-spacing: 2px;
+
+    transition: 0.3s ease;
+}
+
+.menu-nav a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -12px;
+
+    width: 0;
+    height: 2px;
+
+    background: #c9a96e;
+
+    transition: 0.3s ease;
+}
+
+.menu-nav a:hover,
+.menu-nav a.activo {
+    color: #c9a96e;
+}
+
+.menu-nav a:hover::after,
+.menu-nav a.activo::after {
+    width: 100%;
+}
+
+
+/* ========================================
+   CONTENEDOR PRINCIPAL
+======================================== */
+
+.reservaciones {
+    max-width: 1300px;
+    min-height: calc(100vh - 110px);
+
+    margin: auto;
+    padding: 80px 40px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+
+/* ========================================
+   LADO IZQUIERDO
+======================================== */
+
+.lado-info {
+    padding: 30px;
+}
+
+.etiqueta {
+    color: #c9a96e;
+
+    font-size: 12px;
+    letter-spacing: 5px;
+
+    margin-bottom: 20px;
+}
+
+.lado-info h1 {
+    max-width: 600px;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(45px, 5vw, 72px);
+
+    font-weight: 400;
+
+    line-height: 1.05;
+    letter-spacing: 2px;
+}
+
+.lado-info h1 span {
+    display: block;
+    color: #c9a96e;
+}
+
+.linea-dorada {
+    width: 150px;
+    height: 1px;
+
+    margin: 30px 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            #c9a96e,
+            transparent
+        );
+}
+
+.descripcion {
+    max-width: 550px;
+
+    color: #999999;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 45px;
+}
+
+
+/* ========================================
+   DATOS RESTAURANTE
+======================================== */
+
+.datos-restaurante {
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+.dato {
+    display: flex;
+    gap: 18px;
+
+    align-items: center;
+}
+
+.icono {
+    width: 50px;
+    height: 50px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #c9a96e;
+    border-radius: 50%;
+
+    color: #c9a96e;
+
+    font-size: 20px;
+
+    transition: 0.3s ease;
+}
+
+.dato:hover .icono {
+    background: #c9a96e;
+    color: #080808;
+
+    transform: scale(1.08);
+}
+
+.dato strong {
+    display: block;
+
+    color: #c9a96e;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    margin-bottom: 6px;
+}
+
+.dato p {
+    color: #bbbbbb;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   LADO FORMULARIO
+======================================== */
+
+.lado-formulario {
+    padding: 5px;
+}
+
+
+/* ========================================
+   FORMULARIO
+======================================== */
+
+#formulario-reserva {
+    padding: 45px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #111111,
+            #080808
+        );
+
+    border:
+        1px solid rgba(201, 169, 110, 0.30);
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.65);
+}
+
+#formulario-reserva h2 {
+    font-family: Georgia, serif;
+
+    font-size: 32px;
+    font-weight: 400;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+.texto-formulario {
+    color: #888888;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    margin-bottom: 35px;
+}
+
+
+/* ========================================
+   CAMPOS
+======================================== */
+
+.grupo-formulario {
+    margin-bottom: 22px;
+}
+
+.grupo-formulario label {
+    display: block;
+
+    color: #c9a96e;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    margin-bottom: 9px;
+}
+
+.grupo-formulario input,
+.grupo-formulario select,
+.grupo-formulario textarea {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    border: 1px solid #333333;
+    border-radius: 3px;
+
+    outline: none;
+
+    background: #090909;
+    color: #ffffff;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+.grupo-formulario textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.grupo-formulario input:hover,
+.grupo-formulario select:hover,
+.grupo-formulario textarea:hover {
+    border-color: #555555;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus,
+.grupo-formulario textarea:focus {
+    border-color: #c9a96e;
+
+    background: #0d0d0d;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(201, 169, 110, 0.08);
+}
+
+.grupo-formulario input::placeholder,
+.grupo-formulario textarea::placeholder {
+    color: #555555;
+}
+
+.grupo-formulario select {
+    cursor: pointer;
+}
+
+.grupo-formulario select option {
+    background: #090909;
+    color: #ffffff;
+}
+
+
+/* ========================================
+   FECHA Y HORA
+======================================== */
+
+.fila-formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+
+/* ========================================
+   BOTÓN RESERVAR
+======================================== */
+
+.boton-reservar {
+    width: 100%;
+
+    margin-top: 10px;
+    padding: 17px 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    border: 1px solid #c9a96e;
+    border-radius: 3px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #604018,
+            #c9a96e
+        );
+
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.boton-reservar:hover:not(:disabled) {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 30px
+        rgba(201, 169, 110, 0.25);
+}
+
+.boton-reservar:disabled {
+    cursor: not-allowed;
+
+    opacity: 0.7;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* ========================================
+   RESULTADO DE RESERVACIÓN
+======================================== */
+
+.resultado-reserva {
+    display: none;
+
+    margin-top: 25px;
+    padding: 35px 30px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #101010,
+            #070707
+        );
+
+    border:
+        1px solid rgba(201, 169, 110, 0.40);
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 20px 60px
+        rgba(0, 0, 0, 0.55);
+}
+
+.resultado-reserva.visible {
+    display: block;
+
+    animation:
+        aparecerResultado
+        0.5s ease;
+}
+
+@keyframes aparecerResultado {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+.resultado-reserva h3 {
+    font-family: Georgia, serif;
+
+    font-size: 22px;
+    font-weight: 400;
+
+    color: #c9a96e;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   LOADING
+======================================== */
+
+.cargando {
+    width: 48px;
+    height: 48px;
+
+    margin:
+        0 auto 22px;
+
+    border:
+        3px solid #292929;
+
+    border-top:
+        3px solid #c9a96e;
+
+    border-right:
+        3px solid #c9a96e;
+
+    border-radius: 50%;
+
+    animation:
+        girar
+        0.8s
+        linear
+        infinite;
+}
+
+@keyframes girar {
+
+    from {
+        transform:
+            rotate(0deg);
+    }
+
+    to {
+        transform:
+            rotate(360deg);
+    }
+
+}
+
+
+/* ========================================
+   QR
+======================================== */
+
+#qr-reserva {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin: 20px 0;
+}
+
+#qr-reserva img,
+#qr-reserva canvas {
+    display: block;
+
+    max-width: 100%;
+
+    padding: 12px;
+
+    background: #ffffff;
+
+    border:
+        4px solid #ffffff;
+
+    border-radius: 8px;
+
+    outline:
+        1px solid rgba(201, 169, 110, 0.50);
+
+    box-shadow:
+        0 0 35px
+        rgba(201, 169, 110, 0.18);
+
+    animation:
+        aparecerQR
+        0.5s ease;
+}
+
+@keyframes aparecerQR {
+
+    from {
+        opacity: 0;
+
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: scale(1);
+    }
+
+}
+
+
+/* ========================================
+   CÓDIGO DE RESERVACIÓN
+======================================== */
+
+#codigo-reserva {
+    margin-top: 18px;
+
+    padding: 14px;
+
+    background: #090909;
+
+    border:
+        1px solid rgba(201, 169, 110, 0.25);
+
+    border-radius: 4px;
+
+    color: #c9a96e;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+
+/* ========================================
+   BOTÓN PDF
+======================================== */
+
+.boton-pdf {
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 15px 20px;
+
+    border:
+        1px solid #c9a96e;
+
+    border-radius: 3px;
+
+    background: transparent;
+
+    color: #c9a96e;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.boton-pdf:hover {
+    background: #c9a96e;
+
+    color: #080808;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(201, 169, 110, 0.20);
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        padding: 25px 20px;
+
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+    .menu-nav {
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 20px;
+    }
+
+    .reservaciones {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding:
+            60px 25px;
+    }
+
+    .lado-info {
+        text-align: center;
+    }
+
+    .lado-info h1 {
+        margin: auto;
+    }
+
+    .linea-dorada {
+        margin:
+            30px auto;
+    }
+
+    .descripcion {
+        margin:
+            0 auto 45px;
+    }
+
+    .datos-restaurante {
+        max-width: 400px;
+
+        margin: auto;
+
+        text-align: left;
+    }
+
+}
+
+
+/* ========================================
+   CELULAR
+======================================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        min-height: auto;
+    }
+
+    .logo h2 {
+        font-size: 26px;
+    }
+
+    .menu-nav {
+        gap: 18px;
+    }
+
+    .menu-nav a {
+        font-size: 10px;
+
+        letter-spacing: 1px;
+    }
+
+    .reservaciones {
+        padding:
+            45px 18px;
+    }
+
+    .lado-info {
+        padding: 10px;
+    }
+
+    .lado-info h1 {
+        font-size: 42px;
+    }
+
+    #formulario-reserva {
+        padding:
+            30px 20px;
+    }
+
+    #formulario-reserva h2 {
+        font-size: 27px;
+    }
+
+    .fila-formulario {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+    .resultado-reserva {
+        padding:
+            30px 18px;
+    }
+
+    #codigo-reserva {
+        font-size: 11px;
+
+        letter-spacing: 1px;
+    }
+
+}
